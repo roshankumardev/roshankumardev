@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake-light.svg" width="100%" alt="Contribution graph snake animation"></picture>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 </p>
 

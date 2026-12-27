@@ -383,6 +383,7 @@ md.push(row((await emit('about', about))('100%')));
 md.push(row((await emit('stack', stack))('100%')));
 md.push(row((await emit('stats', stats))('49%'), (await emit('languages', languages))('49%')));
 md.push(row((await emit('streak', streak))('100%')));
+md.push(row(`<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${config.username}/${config.username}/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/${config.username}/${config.username}/output/snake-light.svg" width="100%" alt="Contribution graph snake animation"></picture>`));
 md.push(row((await emit('projects', projectsHeading))('100%')));
 const projects = [];
 for (const [i, p] of config.projects.slice(0, 4).entries()) projects.push((await emit(`project-${i + 1}`, project, p, i))('49%', p.url));
