@@ -11,16 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="1542 commits, 0 PRs, 1 issues, 2 stars, 21 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="1543 commits, 0 PRs, 1 issues, 2 stars, 21 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 84%, JavaScript 7%, TypeScript 3%, CSS 2%, PHP 2%, Other 2%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="19 contributions in the past year, current streak 1 days, longest 2 days"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake-light.svg" width="100%" alt="Contribution graph snake animation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="20 contributions in the past year, current streak 1 days, longest 2 days"></picture>
 </p>
 
 <p align="center">
@@ -46,4 +42,8 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake-light.svg" width="100%" alt="Contribution graph snake animation"></picture>
 </p>
