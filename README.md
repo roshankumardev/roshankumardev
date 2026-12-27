@@ -1,136 +1,45 @@
-<h1 align="left">Hey 👋 &lt;Coder's/&gt; </h1>
-
-###
-
-My name is **Roshan** and I'm a **Software Developer**, from **New Delhi, India**
-
-![git_profile](https://github.com/roshankumardev/roshankumardev/assets/127415063/653023dd-da3a-44e5-8ab5-7364ec4aa8ae)
-
-This is my [Portfolio Website](https://www.roshandev.space/)
-
-###
-
-<h2 align="left">💫 About Me:</h2>
-
-###
-
-✨ *Creating bugs since* <br>
-    **2023**
-    
-🔭 *I’m currently working on* <br>
-   **MERN Full Stack Projects**;
-
-👯 *I’m looking to collaborate on* <br>
-   **SASS Platform Using MERN**;
-
-🌱 *I’m currently learning* <br>
-   **ReactJS, NextJs, Node Js & Express.js, and MongoDB**;
-
-🤝 *I’m looking for help with* <br>
-   **Data Structures and Algorithms**;
-
-💬 *Ask me about* <br>
-   **mern stack developement, frontend developement, I am happy to help**;
-
-📫 *How to reach me* <br>
-   **roshan.kumr010@gmail.com**;
-
-⚡ *Fun fact* <br>
-   Learning New Things
-
-###
-
-<h2 align="left">🌐 Socials:</h2>
-  
-###
-
-<p align="left">
-  <a href="https://twitter.com/dev_roshan_" target="blank"><img align="center"
-          src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
-          alt="dev_roshan_" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/developerroshan" target="blank" style="text-decoration: none;"><img
-          align="center"
-          src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-          alt="developerroshan" height="30" width="40" /></a>
-  <a href="https://instagram.com/developer_roshan_" target="blank"><img align="center"
-          src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-          alt="developer_roshan_" height="30" width="40" /></a>
-  <a href="https://www.behance.net/roshangraphics" target="blank"><img align="center"
-          src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg"
-          alt="roshangraphics" height="30" width="40" /></a>
-  <a href="https://www.codechef.com/users/devroshan" target="blank"><img align="center"
-          src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="devroshan" height="30"
-          width="40" /></a>
-  <a href="https://www.hackerrank.com/developerroshan" target="blank"><img align="center"
-          src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-          alt="developerroshan" height="30" width="40" /></a>
-  <a href="https://www.leetcode.com/dev_roshan" target="blank">
-      <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg"
-          alt="dev_roshan" height="30" width="40" /></a>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="ROSHAN, Software Development Engineer - 1 (SDE - 1), New Delhi, India"></picture>
 </p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: feat: building full-stack web apps &#38; AI tools (today); chore: learning system design &#38; cloud architecture (this week); release: shipped updated portfolio &#38; UI kit (last month); init: started coding &#38; shipping projects (2024)"></picture>
+</p>
 
-<h2 align="left">💻 Tech Stack:</h2> 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, React, Next.js, Node.js, Express, Tailwind, Three.js, GSAP, HTML, CSS, MongoDB, PostgreSQL, Git, Figma, Vercel"></picture>
+</p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="640 commits, 48 PRs, 17 issues, 9 stars, 23 repos (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 52%, JavaScript 31%, CSS 11%, HTML 5%, Shell 1% (sample data)"></picture>
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" height="40" /> 
-   <img width="12" />
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" height="40" />
-   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-   <img width="12" />
-   <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" height="40"/>
-   <img width="12" />
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1014 contributions in the past year, current streak 3 days, longest 11 days (sample data)"></picture>
+</p>
 
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
 
-<img src="https://raw.githubusercontent.com/roshankumardev/roshankumardev/output/snake.svg" alt="Snake animation" />
+<p align="center">
+<a href="https://github.com/roshankumardev/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="roshankumardev: Animated pixel-square GitHub profile README generated with Node.js and SVG."></picture></a>
+<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="portfolio: Personal developer portfolio showcasing full-stack web apps and experiments."></picture></a>
+</p>
 
-###
+<p align="center">
+<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="saas-starter: Full-stack MERN starter kit with auth, dashboards, and modular API routes."></picture></a>
+<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="ai-workspace: Minimal notes and workflow assistant powered by modern AI APIs."></picture></a>
+</p>
 
-<h2 align="left">📊 GitHub Stats:</h2>
+<p align="center">
+<a href="https://www.roshandev.space/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="roshan.kmr"></picture></a>
+<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="roshankumardev"></picture></a>
+<a href="https://www.linkedin.com/in/roshankumarr"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="roshankumarr"></picture></a>
+<a href="mailto:roshan.kumr010@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email"></picture></a>
+</p>
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=roshankumardev&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=roshankumardev&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  
-  <img src="https://streak-stats.demolab.com?user=roshankumardev&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  
-  <img src="https://github-profile-trophy.vercel.app?username=roshankumardev&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=roshankumardev&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-
-###
-
-###
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=roshankumardev&label=Profile%20views&color=0e75b6&style=flat" alt="roshankumardev" /> </p>
-
-###
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+</p>

@@ -1,0 +1,69 @@
+{
+  "username": "roshankumardev",
+  "name": "ROSHAN",
+  "role": "Software Development Engineer - 1 (SDE - 1)",
+  "location": "New Delhi, India",
+  "photo": "profile/photo.jpg",
+  "crop": null,
+  "backgroundTolerance": 40,
+  "about": [
+    { "message": "feat: building full-stack web apps & AI tools", "date": "today" },
+    { "message": "chore: learning system design & cloud architecture", "date": "this week" },
+    { "message": "release: shipped updated portfolio & UI kit", "date": "last month" },
+    { "message": "init: started coding & shipping projects", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "GSAP", "icon": "gsap" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "roshankumardev",
+      "url": "https://github.com/roshankumardev/roshankumardev",
+      "description": "Animated pixel-square GitHub profile README generated with Node.js and SVG.",
+      "language": "JavaScript",
+      "tags": ["svg", "node"]
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/roshankumardev",
+      "description": "Personal developer portfolio showcasing full-stack web apps and experiments.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "ui"]
+    },
+    {
+      "name": "saas-starter",
+      "url": "https://github.com/roshankumardev",
+      "description": "Full-stack MERN starter kit with auth, dashboards, and modular API routes.",
+      "language": "TypeScript",
+      "tags": ["mern", "saas"]
+    },
+    {
+      "name": "ai-workspace",
+      "url": "https://github.com/roshankumardev",
+      "description": "Minimal notes and workflow assistant powered by modern AI APIs.",
+      "language": "Python",
+      "tags": ["ai", "web"]
+    }
+  ],
+  "links": [
+    { "label": "roshan.kmr", "icon": "globe", "url": "https://www.roshandev.space/" },
+    { "label": "roshankumardev", "icon": "github", "url": "https://github.com/roshankumardev" },
+    { "label": "roshankumarr", "icon": "linkedin", "url": "https://www.linkedin.com/in/roshankumarr" },
+    { "label": "Email", "icon": "email", "url": "mailto:roshan.kumr010@gmail.com" }
+  ]
+}
