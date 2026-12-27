@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="1543 commits, 0 PRs, 1 issues, 2 stars, 21 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 84%, JavaScript 7%, TypeScript 3%, CSS 2%, PHP 2%, Other 2%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="640 commits, 48 PRs, 17 issues, 9 stars, 23 repos (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 52%, JavaScript 31%, CSS 11%, HTML 5%, Shell 1% (sample data)"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="19 contributions in the past year, current streak 1 days, longest 2 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1014 contributions in the past year, current streak 3 days, longest 11 days (sample data)"></picture>
 </p>
 
 <p align="center">
@@ -25,12 +25,12 @@
 
 <p align="center">
 <a href="https://github.com/roshankumardev/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="roshankumardev: Animated pixel-square GitHub profile README generated with Node.js and SVG."></picture></a>
-<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="portfolio: Personal developer portfolio showcasing full-stack web apps and experiments."></picture></a>
+<a href="https://github.com/roshankumardev/backend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="backend: Backend API project built with JavaScript and Node.js."></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="saas-starter: Full-stack MERN starter kit with auth, dashboards, and modular API routes."></picture></a>
-<a href="https://github.com/roshankumardev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="ai-workspace: Minimal notes and workflow assistant powered by modern AI APIs."></picture></a>
+<a href="https://github.com/roshankumardev/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="portfolio: Personal developer portfolio website showcasing projects and skills."></picture></a>
+<a href="https://github.com/roshankumardev/ecommerce-project-react"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="ecommerce-project-react: E-commerce frontend web application built with React."></picture></a>
 </p>
 
 <p align="center">

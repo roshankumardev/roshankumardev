@@ -4,8 +4,8 @@
   "role": "Software Development Engineer - 1 (SDE - 1)",
   "location": "New Delhi, India",
   "photo": "profile/photo.jpg",
-  "crop": null,
-  "backgroundTolerance": 40,
+  "crop": { "x": 0.12, "y": 0.0, "size": 0.78 },
+  "backgroundTolerance": 34,
   "about": [
     { "message": "feat: building full-stack web apps & AI tools", "date": "today" },
     { "message": "chore: learning system design & cloud architecture", "date": "this week" },
@@ -36,28 +36,28 @@
       "url": "https://github.com/roshankumardev/roshankumardev",
       "description": "Animated pixel-square GitHub profile README generated with Node.js and SVG.",
       "language": "JavaScript",
-      "tags": ["svg", "node"]
+      "tags": ["svg", "nodejs"]
+    },
+    {
+      "name": "backend",
+      "url": "https://github.com/roshankumardev/backend",
+      "description": "Backend API project built with JavaScript and Node.js.",
+      "language": "JavaScript",
+      "tags": ["backend", "api"]
     },
     {
       "name": "portfolio",
-      "url": "https://github.com/roshankumardev",
-      "description": "Personal developer portfolio showcasing full-stack web apps and experiments.",
-      "language": "TypeScript",
-      "tags": ["nextjs", "ui"]
+      "url": "https://github.com/roshankumardev/portfolio",
+      "description": "Personal developer portfolio website showcasing projects and skills.",
+      "language": "HTML",
+      "tags": ["portfolio", "web"]
     },
     {
-      "name": "saas-starter",
-      "url": "https://github.com/roshankumardev",
-      "description": "Full-stack MERN starter kit with auth, dashboards, and modular API routes.",
-      "language": "TypeScript",
-      "tags": ["mern", "saas"]
-    },
-    {
-      "name": "ai-workspace",
-      "url": "https://github.com/roshankumardev",
-      "description": "Minimal notes and workflow assistant powered by modern AI APIs.",
-      "language": "Python",
-      "tags": ["ai", "web"]
+      "name": "ecommerce-project-react",
+      "url": "https://github.com/roshankumardev/ecommerce-project-react",
+      "description": "E-commerce frontend web application built with React.",
+      "language": "JavaScript",
+      "tags": ["react", "ecommerce"]
     }
   ],
   "links": [

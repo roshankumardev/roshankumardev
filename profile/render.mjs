@@ -114,8 +114,15 @@ async function face() {
   const { width: W, height: H, channels: C } = info;
   const at = (i) => [px[i * C], px[i * C + 1], px[i * C + 2]];
 
-  // Plain background: flood fill from the top and sides with pixels close to the top-corner colour.
-  const corners = [at(2 * W + 2), at(2 * W + W - 3)];
+  // Plain background: flood fill from the top and sides with pixels close to the edge colours.
+  const corners = [
+    at(2 * W + 2),
+    at(2 * W + W - 3),
+    at(Math.floor(H * 0.4) * W + 2),
+    at(Math.floor(H * 0.4) * W + W - 3),
+    at(Math.floor(H * 0.65) * W + 2),
+    at(Math.floor(H * 0.65) * W + W - 3),
+  ];
   const bg = new Uint8Array(W * H), stack = [];
   for (let x = 0; x < W; x++) stack.push(x);
   for (let y = 0; y < H; y++) stack.push(y * W, y * W + W - 1);
